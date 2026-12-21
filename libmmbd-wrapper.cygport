@@ -1,0 +1,18 @@
+NAME=libmmbd-wrapper
+VERSION=0.1
+RELEASE=1
+LICENSE="BSD-2-Clause"
+HOMEPAGE="https://github.com/tyan0/libmmbd-wrapper"
+SRC_URI="
+	cygmmbd.c
+	Makefile
+	README.md
+"
+SRC_DIR=.
+CATEGORY="Libs"
+SUMMARY="Wrapper to use libmmbd64.dll from cygwin libbluray"
+src_compile() {
+	cd ${B}
+	lndirs
+	cygmake
+}
